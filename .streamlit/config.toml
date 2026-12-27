@@ -1,0 +1,28 @@
+[theme]
+base = "light"
+primaryColor = "#0F7C86"
+backgroundColor = "#EEF4F1"
+secondaryBackgroundColor = "#E0ECE8"
+textColor = "#0B2A33"
+font = "Atkinson"
+headingFont = "Bricolage"
+baseFontSize = 18
+
+[[theme.fontFaces]]
+family = "Atkinson"
+url = "app/static/atkinson.woff2"
+weight = "200 800"
+
+[[theme.fontFaces]]
+family = "Bricolage"
+url = "app/static/bricolage.woff2"
+weight = "200 800"
+
+[server]
+enableStaticServing = true
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
