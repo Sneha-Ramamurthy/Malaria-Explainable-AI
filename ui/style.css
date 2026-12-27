@@ -1,0 +1,125 @@
+/* Fonts are declared in .streamlit/config.toml and served from ui/static, so they work offline. */
+:root {--ink:#0B2A33; --teal:#0F7C86; --paper:#EEF4F1; --line:#C9DAD4; --turmeric:#F2B134;
+       --display:'Bricolage', 'Segoe UI', sans-serif; --text:'Atkinson', 'Segoe UI', sans-serif}
+.stApp .block-container {max-width:100%; padding:2.6rem clamp(1rem,2.5vw,3rem) 4rem}
+[data-testid="stMarkdownContainer"] > p {max-width:100ch}
+.stApp h2, .stApp h3 {font-family:var(--display); font-weight:750; letter-spacing:-.015em; color:var(--ink)}
+.stApp h3 {font-size:1.7rem; margin-top:1.4rem}
+
+.hero {display:grid; grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr); gap:3rem; align-items:center; background:var(--ink);
+       color:#E7F0ED; padding:1.9rem 2.2rem; border-radius:20px 20px 4px 4px}
+.stApp .hero h1 {font-family:var(--display); color:#fff; font-weight:800; font-stretch:88%;
+       font-size:clamp(2.2rem, 4.6vw, 5.4rem); line-height:1.02; letter-spacing:-.025em; margin:0; padding:0}
+.hero p {margin:1.1rem 0 0; font-size:1.13rem; line-height:1.55; color:#BFD6D3; max-width:46ch}
+.hero p.warn {color:var(--turmeric); border-top:1px solid #31545C; padding-top:1rem}
+.hero figure {margin:0; justify-self:end; width:100%; max-width:640px}
+.frame {position:relative; border:1px solid #47707A; padding:8px; background:
+        repeating-linear-gradient(90deg,#ffffff0d 0 1px,transparent 1px 12.5%),
+        repeating-linear-gradient(0deg,#ffffff0d 0 1px,transparent 1px 16.6%), #0E343E}
+.frame img {display:block; width:100%; height:auto}
+.lat {position:absolute; z-index:1; left:10px; font-size:.85rem; color:#BFD6D3}
+.lat.top {top:8px} .lat.bottom {bottom:8px}
+.lon {display:flex; justify-content:space-between; font-size:.85rem; color:#BFD6D3; padding-top:.3rem}
+.hero figcaption {font-size:.92rem; color:#8FB1B0; margin-top:.4rem}
+
+div[role="tablist"] {gap:.4rem; border-bottom:2px solid var(--ink)}
+[role="tab"] {padding:.6rem 1.2rem; border-radius:10px 10px 0 0}
+[role="tab"] p {font-family:var(--display); font-size:1.12rem; font-weight:700}
+[role="tab"][aria-selected="true"] {background:var(--ink)}
+[role="tab"][aria-selected="true"] p {color:#fff}
+[role="tab"]:focus-visible {outline:3px solid var(--turmeric); outline-offset:2px}
+div[data-baseweb="tab-highlight"], div[data-baseweb="tab-border"] {display:none}
+
+.answers {display:grid; gap:1px; background:var(--line); border:1px solid var(--line); border-radius:14px;
+          overflow:hidden; margin:1rem 0 1.2rem}
+.answers.n4 {grid-template-columns:repeat(4,1fr)} .answers.n3 {grid-template-columns:repeat(3,1fr)}
+.answer {background:#fff; padding:1.1rem 1.2rem 1.2rem}
+.stApp .answer p {margin:0; font-size:.95rem; color:#47636A}
+.answer b {display:block; font-family:var(--display); font-weight:800; font-stretch:85%; font-size:2rem;
+           line-height:1.1; margin:.35rem 0 .45rem; color:var(--mark)}
+.answer span {display:block; font-size:.95rem; line-height:1.45}
+
+.scale {display:flex; align-items:center; gap:.6rem; font-size:.95rem; margin:-.3rem 0 .8rem}
+.scale i {flex:1; height:10px; border-radius:5px}
+[role="tablist"] [data-testid="stMarkdownContainer"] p {margin:0}
+[data-testid="stImage"] img {border:1px solid var(--line); border-radius:6px; background:#fff}
+
+.compare {width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums}
+.compare th, .compare td {border:0; border-bottom:1px solid var(--line); padding:.5rem .4rem; text-align:right}
+.compare th {text-align:left} .compare tr:first-child > * {border-bottom:2px solid var(--ink); font-weight:700}
+
+.verdict {border-left:8px solid; background:#fff; border-radius:4px 14px 14px 4px; padding:1.2rem 1.4rem; margin-bottom:1rem}
+.verdict b {font-family:var(--display); font-weight:800; font-stretch:85%; font-size:2.3rem; display:block}
+.bar {position:relative; height:14px; background:#DCE8E4; border-radius:7px; margin:.8rem 0 .4rem}
+.bar i {position:absolute; inset:0 auto 0 0; border-radius:7px}
+.bar u {position:absolute; top:-5px; height:24px; width:3px; background:var(--ink)}
+
+.stats {display:flex; flex-wrap:wrap; margin:1.2rem 0; border-block:2px solid var(--ink)}
+.stats div {flex:1; min-width:150px; padding:.8rem 1rem}
+.stats b {display:block; font-family:var(--display); font-weight:800; font-size:3rem; line-height:1}
+
+.stApp ol.steps {list-style:none; counter-reset:s; display:grid; grid-template-columns:repeat(4,1fr); gap:1.4rem; padding:0}
+.stApp ol.steps li {counter-increment:s; border-top:3px solid var(--ink); padding:.8rem 0 0; margin:0}
+.steps li::before {content:counter(s); font-family:var(--display); font-weight:800; font-size:2.6rem; color:var(--teal); line-height:1}
+.steps b {display:block; font-family:var(--display); font-size:1.3rem; margin:.3rem 0} .steps span {display:block}
+.glossary {display:grid; grid-template-columns:repeat(2,1fr); gap:0 2.4rem; margin:0}
+.glossary div {display:grid; grid-template-columns:8.5rem 1fr; border-bottom:1px solid var(--line); padding:.7rem 0}
+.glossary dt {font-family:var(--display); font-weight:700} .glossary dd {margin:0}
+
+/* Hero map: a satellite pass sweeps the scene, and the months take turns. */
+.frame .shot {position:relative; overflow:hidden}
+.frame .shot img + img {position:absolute; inset:0}
+.shot::after {content:""; position:absolute; top:0; bottom:0; width:18%; left:-20%; pointer-events:none;
+       background:linear-gradient(90deg,transparent,#7FE3D433 80%,#B8FFF2 100%)}
+.hero figcaption {display:grid} .hero figcaption span {grid-area:1/1}
+.hero figcaption span + span, .frame .shot img + img {opacity:0}
+
+.stats b, .verdict b {line-height:1.1}
+.answer {transition:box-shadow .2s, background .2s}
+.answer:hover {background:#F8FBFA; box-shadow:inset 0 5px 0 var(--mark)}
+
+@media (prefers-reduced-motion:no-preference) {
+  .hero h1 {animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+  .hero p {animation:rise .8s .15s cubic-bezier(.2,.7,.2,1) both}
+  .hero p.warn {animation-delay:.3s}
+  .frame .shot img:first-child {animation:wipe 1.8s .2s ease-out both}
+  .shot::after {animation:sweep 6s .2s linear infinite}
+  .frame .shot img + img, .hero figcaption span + span {animation:turn 10s 3s ease-in-out infinite}
+  .hero figcaption span:first-child:not(:only-child) {animation:turn-back 10s 3s ease-in-out infinite}
+
+  .answer {animation:rise .6s both}
+  .answer:nth-child(2) {animation-delay:.1s} .answer:nth-child(3) {animation-delay:.2s}
+  .answer:nth-child(4) {animation-delay:.3s} .answer:nth-child(5) {animation-delay:.4s}
+  .answer:nth-child(6) {animation-delay:.5s}
+  .verdict {animation:slide .6s both}
+  .bar i {animation:grow 1.2s .2s cubic-bezier(.2,.7,.2,1) both; transform-origin:left}
+  .stats div {animation:rise .6s both} .stats div:nth-child(2) {animation-delay:.15s}
+  .stats div:nth-child(3) {animation-delay:.3s}
+  [data-testid="stImage"] img, [data-testid="stVegaLiteChart"] {animation:wipe 1.1s ease-out both}
+  .compare tr {animation:slide .5s both}
+  .compare tr:nth-child(2) {animation-delay:.08s} .compare tr:nth-child(3) {animation-delay:.16s}
+  .compare tr:nth-child(4) {animation-delay:.24s} .compare tr:nth-child(5) {animation-delay:.32s}
+  .compare tr:nth-child(6) {animation-delay:.4s}
+  .stApp ol.steps li {animation:wipe .7s both} .stApp ol.steps li:nth-child(2) {animation-delay:.35s}
+  .stApp ol.steps li:nth-child(3) {animation-delay:.7s} .stApp ol.steps li:nth-child(4) {animation-delay:1.05s}
+  [role="tab"] {transition:background .25s}
+  [data-testid="stDownloadButton"] button {transition:transform .15s}
+  [data-testid="stDownloadButton"] button:hover {transform:translateY(-2px)}
+  @supports (animation-timeline:view()) {
+    .stApp h3, .glossary div {animation:rise both; animation-timeline:view(); animation-range:entry 0% entry 100%}
+  }
+}
+@keyframes rise {from {opacity:0; transform:translateY(22px)}}
+@keyframes slide {from {opacity:0; transform:translateX(-24px)}}
+@keyframes wipe {from {clip-path:inset(0 100% 0 0)} to {clip-path:inset(0)}}
+@keyframes grow {from {transform:scaleX(0)}}
+@keyframes sweep {from {left:-20%} 55%, to {left:105%}}
+@keyframes turn {0%, 40% {opacity:0} 50%, 90% {opacity:1} to {opacity:0}}
+@keyframes turn-back {0%, 40% {opacity:1} 50%, 90% {opacity:0} to {opacity:1}}
+
+@media (max-width:900px) {
+  .hero {grid-template-columns:minmax(0,1fr); padding:1.4rem; gap:1.6rem}
+  .answers.n4, .answers.n3, .glossary, .stApp ol.steps {grid-template-columns:1fr}
+}
+
+[data-testid="stCaptionContainer"] p, [data-testid="stImageCaption"] {font-size:.95rem}
